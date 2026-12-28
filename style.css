@@ -11,3 +11,5 @@ dialog{border:1px solid var(--line);border-radius:12px;background:var(--paper);c
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 .featured{display:block}.featured-card{display:grid;grid-template-columns:1fr 1.15fr;cursor:default;overflow:hidden}.featured-card:hover{transform:none;box-shadow:none}.project-art{height:100%;min-height:270px}.featured-card .card-body{padding:28px}.featured-card h3{font-size:clamp(25px,2.7vw,39px);line-height:1.08;margin:12px 0}.featured-card p{font-size:16px;line-height:1.55}.project-tags{margin-top:16px}.project-tags span{font-size:12px;padding:6px 10px}.project-links{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-top:22px}.project-links .primary{padding:12px 16px}
 @media(max-width:760px){.featured-card{grid-template-columns:1fr}.project-art{min-height:0;height:210px}.featured-card .card-body{padding:20px}}
+
+.footer-links{display:flex;gap:16px;flex-wrap:wrap}
