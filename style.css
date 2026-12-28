@@ -23,3 +23,17 @@ dialog{border:1px solid var(--line);border-radius:12px;background:var(--paper);c
 .contact-links{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
 .outline-link{display:inline-flex;align-items:center;justify-content:center;padding:14px 19px;border:1px solid var(--accent);border-radius:5px;color:var(--accent);font-size:14px;font-weight:700;transition:background .2s,color .2s}
 .outline-link:hover{background:var(--accent);color:white}
+
+.featured{display:grid;gap:20px}
+.research-card{display:grid;grid-template-columns:1fr 1.15fr;border:1px solid var(--line);border-radius:9px;background:#fbfdf9;overflow:hidden}
+.research-visual{display:grid;place-items:center;min-height:230px;background:linear-gradient(145deg,#373657,#625c94 60%,#8078ad)}
+.research-visual svg{width:100%;max-height:240px}
+.research-card .card-body{padding:28px}
+.research-card h3,.background-card h3{font-family:Georgia,serif;font-weight:400;letter-spacing:-.04em;font-size:30px;margin:10px 0}
+.research-card p,.background-card p{font-size:16px;line-height:1.55;color:var(--muted);margin:0 0 12px}
+.research-link,.about-link{display:inline-block;margin-top:18px;color:var(--accent)}
+.background-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:30px}
+.background-card{padding:22px;background:#f5f9f4;border:1px solid var(--line);border-radius:9px}
+.background-card .tags{margin-top:14px}
+.background-card .tags span{font-size:12px;border-color:#c2d4ca;padding:6px 10px}
+@media(max-width:760px){.research-card,.background-grid{grid-template-columns:1fr}.research-visual{min-height:160px}.research-card .card-body{padding:20px}.hero h1{font-size:clamp(43px,10.5vw,76px)}}
